@@ -5,4 +5,5 @@ BuildResults.xml
 
 JetViewERS.cfg
 
-JVER.xml
+# Nur die erzeugte Kopie im Output-Ordner ignorieren, die JVER.xml des Projekts gehoert ins Repo
+**/Output/JVER.xml
