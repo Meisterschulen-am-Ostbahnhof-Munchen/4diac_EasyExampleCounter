@@ -7,3 +7,7 @@ JetViewERS.cfg
 
 # Nur die erzeugte Kopie im Output-Ordner ignorieren, die JVER.xml des Projekts gehoert ins Repo
 **/Output/JVER.xml
+
+# Automatische Backups und Logs der ISO-Designer-Konvertierung
+*_Backup_*.zip
+Conversion_*.log
